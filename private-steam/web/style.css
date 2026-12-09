@@ -1,0 +1,213 @@
+:root {
+  color-scheme: dark;
+  font:
+    16px/1.6 system-ui,
+    sans-serif;
+  background: #0b111c;
+  color: #e5edf8;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header {
+  padding: 1.2rem 5%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #293648;
+  background: #101b2b;
+}
+.brand {
+  color: #69d3ff;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+main {
+  max-width: 1300px;
+  padding: 2rem 5%;
+  margin: auto;
+}
+h1 {
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+h2 {
+  margin-top: 2rem;
+}
+p {
+  color: #adbed3;
+}
+button,
+input,
+select {
+  font: inherit;
+  border: 1px solid #354b68;
+  border-radius: 10px;
+  padding: 0.65rem 0.9rem;
+  background: #17283d;
+  color: #edf5ff;
+}
+button {
+  cursor: pointer;
+}
+button:hover {
+  background: #254260;
+}
+a {
+  color: #80d9ff;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #77dbff;
+  outline-offset: 3px;
+}
+input {
+  min-width: 0;
+}
+label {
+  display: grid;
+  gap: 0.5rem;
+}
+nav,
+.toolbar {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+.metric,
+.achievement {
+  padding: 1rem;
+  background: #142236;
+  border: 1px solid #263951;
+  border-radius: 14px;
+}
+.metric strong {
+  display: block;
+  font-size: 1.8rem;
+  color: #82deff;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+.game {
+  padding: 0;
+  text-align: left;
+  overflow: hidden;
+  background: #142236;
+}
+.game img {
+  width: 100%;
+  aspect-ratio: 460/215;
+  object-fit: cover;
+}
+.game div {
+  padding: 1rem;
+}
+.game h3 {
+  margin: 0;
+}
+.game p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+.game progress {
+  width: 100%;
+}
+progress {
+  accent-color: #69d3ff;
+}
+#profile {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+#profile img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+#profile h1 {
+  font-size: 2rem;
+}
+.achievement {
+  display: flex;
+  gap: 1rem;
+  margin: 0.75rem 0;
+  align-items: start;
+}
+.achievement img {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+}
+.achievement h3 {
+  margin: 0;
+}
+.achievement p {
+  margin: 0.3rem 0;
+}
+.achievement small {
+  color: #9eafc5;
+}
+.locked {
+  opacity: 0.8;
+}
+.login {
+  max-width: 620px;
+  padding-top: 10vh;
+}
+.login form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.login button {
+  background: #256288;
+}
+.notice {
+  border-left: 3px solid #e8ba6e;
+  padding-left: 1rem;
+}
+#detail > img {
+  max-width: 460px;
+  width: 100%;
+  border-radius: 16px;
+}
+.toolbar input {
+  flex: 1;
+}
+footer {
+  margin-top: 2rem;
+}
+@media (max-width: 500px) {
+  main {
+    padding: 1.2rem;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .achievement {
+    gap: 0.65rem;
+  }
+  .achievement img {
+    width: 48px;
+    height: 48px;
+  }
+}
+[hidden] {
+  display: none !important;
+}

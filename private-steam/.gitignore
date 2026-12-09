@@ -1,0 +1,6 @@
+__pycache__/
+data/
+*.sqlite*
+service.env
+settings.json
+access.txt

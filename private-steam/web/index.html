@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Mi biblioteca · Steam</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <span class="brand">◈ STEAM / PERSONAL</span
+      ><button id="logout">Cerrar sesión</button>
+    </header>
+    <main>
+      <div id="profile"></div>
+      <p id="status" role="status">Consultando caché…</p>
+      <section id="stats" class="metrics"></section>
+      <nav>
+        <button data-tab="all">Biblioteca</button
+        ><button data-tab="completed">Completados</button
+        ><button data-tab="recent">Recientes</button
+        ><button data-tab="near">Cerca del 100 %</button>
+      </nav>
+      <section id="library">
+        <div class="toolbar">
+          <input
+            id="search"
+            placeholder="Buscar videojuego"
+            aria-label="Buscar videojuego"
+          /><select id="filter" aria-label="Filtrar">
+            <option value="all">Todos</option>
+            <option value="completed">100 %</option>
+            <option value="started">Iniciados</option>
+            <option value="new">Sin iniciar</option>
+            <option value="no_achievements">Sin logros</option>
+            <option value="unavailable">Datos no disponibles</option></select
+          ><select id="sort" aria-label="Ordenar">
+            <option value="name">Nombre</option>
+            <option value="hours">Horas</option>
+            <option value="progress">Progreso</option>
+            <option value="missing">Menos pendientes</option>
+            <option value="mostMissing">Más pendientes</option>
+            <option value="recent">Actividad</option>
+          </select>
+        </div>
+        <div id="games" class="grid"></div>
+        <h2>Últimos logros</h2>
+        <div id="recent"></div>
+      </section>
+      <section id="detail" hidden></section>
+      <p>
+        <a href="api/openapi.json"
+          >Documentación OpenAPI (requiere sesión o token)</a
+        >
+      </p>
+    </main>
+  </body>
+</html>
